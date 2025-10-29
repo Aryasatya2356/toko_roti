@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:toko_roti/helpers/database_helper.dart'; // Sesuaikan path
-import 'package:toko_roti/screens/admin/admin_product_form_screen.dart'; // Sesuaikan path
+import 'package:toko_roti/helpers/database_helper.dart';
+import 'package:toko_roti/screens/admin/admin_product_form_screen.dart';
 
 class AdminProductListScreen extends StatefulWidget {
   @override

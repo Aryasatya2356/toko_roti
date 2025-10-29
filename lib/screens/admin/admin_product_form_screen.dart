@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:toko_roti/helpers/database_helper.dart'; // Sesuaikan path
+import 'package:toko_roti/helpers/database_helper.dart';
 
 class AdminProductFormScreen extends StatefulWidget {
   // Kita buat variabel 'product'
@@ -79,7 +79,6 @@ class _AdminProductFormScreenState extends State<AdminProductFormScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        // Judulnya ganti-ganti
         title: Text(_isUpdateMode ? 'Edit Produk' : 'Tambah Produk Baru'),
       ),
       body: Padding(

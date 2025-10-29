@@ -103,7 +103,7 @@ class DatabaseHelper {
     return null; // Gagal, kembalikan null
   }
 
-// --- NANTI KITA TAMBAH FUNGSI LAIN DI SINI ---
+// ---  TAMBAH FUNGSI LAIN DI SINI ---
 // (seperti getProducts, createTransaction, dll)
 
   // --- FUNGSI UNTUK PRODUK (PEMBELI & ADMIN) ---
